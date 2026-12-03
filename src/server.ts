@@ -21,7 +21,7 @@ const angularApp = new AngularNodeAppEngine();
  * app.get('/api/{*splat}', (req, res) => {
  *   // Handle API request
  * });
- * ```
+ * ``` 
  */
 
 /**
