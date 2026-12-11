@@ -1,0 +1,49 @@
+footer {
+    background-color: #212529;
+    color: white;
+    padding: 1.5rem 0;
+
+    .container {
+        max-width: 1140px;
+        margin: 0 auto;
+    }
+
+    .row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    h5 {
+        font-size: 1.25rem;
+        margin-bottom: 1rem;
+        font-weight: bold;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+    }
+
+    a {
+        color: white;
+        text-decoration: none;
+        transition: color 0.3s;
+
+        &:hover {
+            color: #0d6efd;
+            text-decoration: underline;
+        }
+    }
+
+    p {
+        margin-top: 1rem;
+        margin-bottom: 0;
+        text-align: right;
+        font-size: 0.9rem;
+    }
+}

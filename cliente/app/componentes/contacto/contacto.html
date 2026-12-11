@@ -1,0 +1,21 @@
+<form action="https://pr-liga.vercel.app/" method="POST">
+              <label for="correo" class="form-label">Correo electrónico</label>
+               <input type="email" class="form-control" id="correo" name="correo" required>
+
+					<div class="mb-3">
+						<label for="asunto" class="form-label">Asunto</label>
+						<select class="form-select" id="asunto" name="asunto" required>
+							<option value="">Elige un asunto</option>
+							<option>Inscripción de un equipo</option>
+							<option>Dudas sobre el reglamento</option>
+							<option>Reclamación de un resultado</option>
+							<option>Quiero ser árbitro</option>
+							<option>Otros</option>
+						</select>
+					</div>
+          <div class="mb-3">
+               <label for="mensaje" class="form-label">Mensaje</label>
+            <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required></textarea>
+          </div>
+             <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+</form>
